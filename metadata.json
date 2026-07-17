@@ -1,0 +1,6 @@
+{
+  "name": "Magla & Asociados",
+  "description": "Sitio web oficial de Magla & Asociados, firma boutique especializada en defensa penal estratégica de alta complejidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
